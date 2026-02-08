@@ -90,7 +90,7 @@ fun BusinessCard(modifier: Modifier = Modifier) {
                 contentAlignment = Alignment.Center
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.eu),
+                    painter = painterResource(id = R.drawable.me),
                     contentDescription = "Profile photo",
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
